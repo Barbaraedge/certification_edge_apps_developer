@@ -1,0 +1,10 @@
+services:
+  mqtt_logger:
+    build: ./imageSource
+    networks:
+      - barbaraServices
+
+networks:
+  barbaraServices:
+    driver: bridge
+    name: barbaraServices
